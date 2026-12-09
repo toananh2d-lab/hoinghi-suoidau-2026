@@ -17,9 +17,7 @@ a{color:inherit}
 :focus-visible{outline:3px solid var(--sun);outline-offset:3px}
 
 /* HERO: bình minh trên đồi Suối Dầu */
-.hero{position:relative;overflow:hidden;color:#fff;
-  background:linear-gradient(180deg,#0b2e4a 0%,#14597f 45%,#f0a45a 85%,#ffd27a 100%);
-  padding:56px 20px 190px}
+.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(180deg,rgba(7,29,48,.78) 0%,rgba(11,46,74,.55) 50%,rgba(11,46,74,.85) 100%),url('bg-hero.jpg') center/cover no-repeat;padding:56px 20px 80px}
 .sun{position:absolute;left:50%;bottom:120px;width:min(46vw,380px);aspect-ratio:1;border-radius:50%;
   background:radial-gradient(circle,#fff3b8 0%,var(--sun) 55%,rgba(247,183,51,0) 72%);
   transform:translate(-50%,60%);animation:rise 2.6s cubic-bezier(.2,.7,.2,1) .2s forwards}
@@ -57,7 +55,8 @@ h2.t{font-size:clamp(24px,3vw,34px);margin:0 0 8px;font-weight:800;color:var(--n
 .card p{margin:0;font-size:14.5px;color:#4a6572}
 
 /* CHƯƠNG TRÌNH */
-.prog{background:var(--night);color:#fff}
+.prog{color:#fff;background:linear-gradient(rgba(8,38,52,.82),rgba(8,38,52,.88)),url('bg-chuongtrinh.jpg') center/cover fixed no-repeat}
+.prog .panel{max-width:760px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:20px;padding:30px 30px 14px;backdrop-filter:blur(6px)}
 .prog h2.t{color:#fff}
 .tl{list-style:none;margin:0;padding:0 0 0 22px;border-left:3px solid var(--sun);max-width:720px}
 .tl li{position:relative;padding:0 0 22px 22px}
@@ -78,19 +77,13 @@ footer{background:#071d30;color:#b9cfdb;text-align:center;padding:28px 20px;font
 @keyframes eq{50%{height:16px}}
 
 @media(max-width:900px){.wrap{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}.formcard iframe{height:820px}}
-@media(max-width:520px){.cards{grid-template-columns:1fr}.hero{padding-bottom:150px}}
-@media(prefers-reduced-motion:reduce){.sun{animation:none;transform:translate(-50%,-20%)}.music.on .eq i{animation:none}html{scroll-behavior:auto}}
+@media(max-width:520px){.cards{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.music.on .eq i{animation:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
 <header class="hero">
-  <div class="sun" aria-hidden="true"></div>
-  <svg class="hills" viewBox="0 0 1440 190" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M0 110 C200 40 380 120 560 80 C760 35 900 110 1100 70 C1260 40 1360 80 1440 60 L1440 190 L0 190Z" fill="#1c7f5e" opacity=".75"/>
-    <path d="M0 140 C220 90 420 160 640 120 C860 80 1040 150 1240 115 C1340 100 1400 120 1440 112 L1440 190 L0 190Z" fill="#2fa36b"/>
-    <path d="M0 170 C300 140 520 190 800 160 C1050 135 1250 185 1440 160 L1440 190 L0 190Z" fill="#fffaf0"/>
-  </svg>
 
   <div class="wrap">
     <div>
@@ -117,16 +110,17 @@ footer{background:#071d30;color:#b9cfdb;text-align:center;padding:28px 20px;font
     <h2 class="t">Bốn hướng phát triển của Suối Dầu</h2>
     <p class="lead">Những lĩnh vực xã đang định hướng phát triển, làm cơ sở để doanh nghiệp, nhà đầu tư tìm hiểu cơ hội phù hợp với quy hoạch.</p>
     <div class="cards">
-      <article class="card"><div class="ph"><img src="assets/nn-cong-nghe-cao.jpg" alt="Phun thuốc cây trồng bằng UAV" onerror="this.remove()"></div><div class="b"><h3>Nông nghiệp công nghệ cao</h3><p>Ứng dụng UAV và kỹ thuật hiện đại vào sản xuất.</p></div></article>
-      <article class="card"><div class="ph"><img src="assets/nn-so.jpg" alt="Truy xuất thông tin sản phẩm nông nghiệp" onerror="this.remove()"></div><div class="b"><h3>Nông nghiệp số</h3><p>Truy xuất thông tin sản phẩm, minh bạch chuỗi giá trị.</p></div></article>
-      <article class="card"><div class="ph"><img src="assets/cong-nghiep.jpg" alt="Công nghiệp thông minh" onerror="this.remove()"></div><div class="b"><h3>Công nghiệp hiện đại</h3><p>Công nghiệp thông minh tại các cụm công nghiệp của xã.</p></div></article>
-      <article class="card"><div class="ph"><img src="assets/hon-ba.jpg" alt="Khu sinh thái Hòn Bà" onerror="this.remove()"></div><div class="b"><h3>Du lịch sinh thái</h3><p>Khai thác thế mạnh khu sinh thái Hòn Bà.</p></div></article>
+      <article class="card"><div class="ph"><img src="nn-cong-nghe-cao.jpg" alt="Phun thuốc cây trồng bằng UAV" onerror="this.remove()"></div><div class="b"><h3>Nông nghiệp công nghệ cao</h3><p>Ứng dụng UAV và kỹ thuật hiện đại vào sản xuất.</p></div></article>
+      <article class="card"><div class="ph"><img src="nn-so.jpg" alt="Truy xuất thông tin sản phẩm nông nghiệp" onerror="this.remove()"></div><div class="b"><h3>Nông nghiệp số</h3><p>Truy xuất thông tin sản phẩm, minh bạch chuỗi giá trị.</p></div></article>
+      <article class="card"><div class="ph"><img src="cong-nghiep.jpg" alt="Công nghiệp thông minh" onerror="this.remove()"></div><div class="b"><h3>Công nghiệp hiện đại</h3><p>Công nghiệp thông minh tại các cụm công nghiệp của xã.</p></div></article>
+      <article class="card"><div class="ph"><img src="hon-ba.jpg" alt="Khu sinh thái Hòn Bà" onerror="this.remove()"></div><div class="b"><h3>Du lịch sinh thái</h3><p>Khai thác thế mạnh khu sinh thái Hòn Bà.</p></div></article>
     </div>
   </div>
 </section>
 
 <section class="prog">
   <div class="in">
+    <div class="panel">
     <h2 class="t">Chương trình Hội nghị</h2>
     <p class="lead" style="color:#b9d3e2">Hội nghị diễn ra trong một buổi chiều, từ 15:00 đến 17:00.</p>
     <ol class="tl">
@@ -138,6 +132,7 @@ footer{background:#071d30;color:#b9cfdb;text-align:center;padding:28px 20px;font
       <li><time>16:20 – 16:40</time>Trao đổi của doanh nghiệp, nhà đầu tư</li>
       <li><time>16:40 – 17:00</time>Phát biểu chỉ đạo và bế mạc Hội nghị</li>
     </ol>
+    </div>
   </div>
 </section>
 
