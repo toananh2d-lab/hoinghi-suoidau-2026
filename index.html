@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hội nghị công bố Quy hoạch chung xã Suối Dầu đến năm 2050 – Đăng ký tham dự</title>
+<meta name="description" content="Suối Dầu – Kết nối tiềm năng, kiến tạo cơ hội đầu tư. 15:00, thứ Sáu 18/12/2026 tại Hội trường Nhà máy thuốc lá Khatoco Khánh Hòa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--night:#0b2e4a;--deep:#0f4a6e;--leaf:#2fa36b;--sun:#f7b733;--dawn:#ff8a4c;--paper:#fffaf0;--ink:#12303f}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Be Vietnam Pro',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+
+/* HERO: bình minh trên đồi Suối Dầu */
+.hero{position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(180deg,#0b2e4a 0%,#14597f 45%,#f0a45a 85%,#ffd27a 100%);
+  padding:56px 20px 190px}
+.sun{position:absolute;left:50%;bottom:120px;width:min(46vw,380px);aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle,#fff3b8 0%,var(--sun) 55%,rgba(247,183,51,0) 72%);
+  transform:translate(-50%,60%);animation:rise 2.6s cubic-bezier(.2,.7,.2,1) .2s forwards}
+@keyframes rise{to{transform:translate(-50%,-20%)}}
+.hills{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:190px;display:block}
+.wrap{position:relative;z-index:2;max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:start}
+.badge{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:6px 14px;border-radius:99px;font-size:14px;margin:0 0 18px}
+h1{font-size:clamp(28px,4.4vw,50px);line-height:1.12;font-weight:800;margin:0 0 14px;text-wrap:balance}
+.slogan{font-size:clamp(17px,2vw,22px);margin:0 0 26px;color:#ffe9b0;font-weight:500}
+.facts{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.facts li{display:flex;gap:12px;align-items:flex-start;background:rgba(11,46,74,.55);padding:12px 16px;border-radius:12px;backdrop-filter:blur(4px)}
+.facts b{display:block;font-size:13px;font-weight:500;color:#ffd27a}
+.facts span.i{font-size:22px;line-height:1.3}
+
+.formcard{background:#fff;color:var(--ink);border-radius:20px;padding:12px;box-shadow:0 24px 60px rgba(4,20,35,.5);scroll-margin-top:16px}
+.formcard h2{margin:8px 10px 6px;font-size:20px}
+.formcard p{margin:0 10px 8px;font-size:14px;color:#4a6572}
+.formcard iframe{width:100%;height:760px;border:0;border-radius:12px;display:block}
+
+/* ĐỊNH HƯỚNG PHÁT TRIỂN */
+section{padding:72px 20px}
+.in{max-width:1120px;margin:0 auto}
+h2.t{font-size:clamp(24px,3vw,34px);margin:0 0 8px;font-weight:800;color:var(--night)}
+.lead{margin:0 0 34px;max-width:60ch;color:#42616f}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 8px 24px rgba(11,46,74,.12);display:flex;flex-direction:column}
+.card .ph{aspect-ratio:4/3;background:linear-gradient(135deg,var(--leaf),var(--deep));position:relative}
+.card:nth-child(2) .ph{background:linear-gradient(135deg,#3b8ed0,var(--night))}
+.card:nth-child(3) .ph{background:linear-gradient(135deg,var(--dawn),#a2431f)}
+.card:nth-child(4) .ph{background:linear-gradient(135deg,#59c48d,#17624a)}
+.card .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card div.b{padding:16px 18px 20px}
+.card h3{margin:0 0 4px;font-size:18px}
+.card p{margin:0;font-size:14.5px;color:#4a6572}
+
+/* CHƯƠNG TRÌNH */
+.prog{background:var(--night);color:#fff}
+.prog h2.t{color:#fff}
+.tl{list-style:none;margin:0;padding:0 0 0 22px;border-left:3px solid var(--sun);max-width:720px}
+.tl li{position:relative;padding:0 0 22px 22px}
+.tl li::before{content:"";position:absolute;left:-33px;top:7px;width:15px;height:15px;border-radius:50%;background:var(--sun);box-shadow:0 0 0 5px rgba(247,183,51,.25)}
+.tl time{font-weight:700;color:var(--sun);display:block}
+
+/* BẢN ĐỒ */
+.map iframe{width:100%;height:380px;border:0;border-radius:18px;box-shadow:0 8px 24px rgba(11,46,74,.15)}
+footer{background:#071d30;color:#b9cfdb;text-align:center;padding:28px 20px;font-size:14px}
+
+/* NHẠC */
+.music{position:fixed;right:16px;bottom:16px;z-index:50;display:flex;align-items:center;gap:10px;border:0;cursor:pointer;
+  background:var(--sun);color:#3a2600;font:700 14px 'Be Vietnam Pro',sans-serif;padding:12px 18px;border-radius:99px;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.music .eq{display:inline-flex;gap:2px;align-items:flex-end;height:16px}
+.music .eq i{width:3px;background:#3a2600;height:4px;border-radius:2px}
+.music.on .eq i{animation:eq .9s ease-in-out infinite}
+.music.on .eq i:nth-child(2){animation-delay:.2s}.music.on .eq i:nth-child(3){animation-delay:.4s}
+@keyframes eq{50%{height:16px}}
+
+@media(max-width:900px){.wrap{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}.formcard iframe{height:820px}}
+@media(max-width:520px){.cards{grid-template-columns:1fr}.hero{padding-bottom:150px}}
+@media(prefers-reduced-motion:reduce){.sun{animation:none;transform:translate(-50%,-20%)}.music.on .eq i{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="sun" aria-hidden="true"></div>
+  <svg class="hills" viewBox="0 0 1440 190" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 110 C200 40 380 120 560 80 C760 35 900 110 1100 70 C1260 40 1360 80 1440 60 L1440 190 L0 190Z" fill="#1c7f5e" opacity=".75"/>
+    <path d="M0 140 C220 90 420 160 640 120 C860 80 1040 150 1240 115 C1340 100 1400 120 1440 112 L1440 190 L0 190Z" fill="#2fa36b"/>
+    <path d="M0 170 C300 140 520 190 800 160 C1050 135 1250 185 1440 160 L1440 190 L0 190Z" fill="#fffaf0"/>
+  </svg>
+
+  <div class="wrap">
+    <div>
+      <p class="badge">UBND xã Suối Dầu, tỉnh Khánh Hòa</p>
+      <h1>Hội nghị công bố Quy hoạch chung xã Suối Dầu đến năm 2050 gắn với xúc tiến đầu tư</h1>
+      <p class="slogan">Suối Dầu – Kết nối tiềm năng, kiến tạo cơ hội đầu tư</p>
+      <ul class="facts">
+        <li><span class="i">🗓️</span><div><b>Thời gian</b>15:00, thứ Sáu, ngày 18/12/2026</div></li>
+        <li><span class="i">📍</span><div><b>Địa điểm</b>Hội trường Nhà máy thuốc lá Khatoco Khánh Hòa, Cụm công nghiệp Trảng É 1, xã Suối Dầu</div></li>
+      </ul>
+    </div>
+
+    <div class="formcard" id="dangky">
+      <h2>Đăng ký tham dự</h2>
+      <p>Điền phiếu bên dưới để Ban tổ chức bố trí chỗ ngồi và đón tiếp.</p>
+      <iframe title="Phiếu đăng ký tham dự Hội nghị"
+        src="https://docs.google.com/forms/d/e/1FAIpQLSd5o8DMQmTgZFBCCeCrTwKKz550YWBazHPxG7qqOX9tnTJdHw/viewform?embedded=true">Đang tải…</iframe>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="in">
+    <h2 class="t">Bốn hướng phát triển của Suối Dầu</h2>
+    <p class="lead">Những lĩnh vực xã đang định hướng phát triển, làm cơ sở để doanh nghiệp, nhà đầu tư tìm hiểu cơ hội phù hợp với quy hoạch.</p>
+    <div class="cards">
+      <article class="card"><div class="ph"><img src="assets/nn-cong-nghe-cao.jpg" alt="Phun thuốc cây trồng bằng UAV" onerror="this.remove()"></div><div class="b"><h3>Nông nghiệp công nghệ cao</h3><p>Ứng dụng UAV và kỹ thuật hiện đại vào sản xuất.</p></div></article>
+      <article class="card"><div class="ph"><img src="assets/nn-so.jpg" alt="Truy xuất thông tin sản phẩm nông nghiệp" onerror="this.remove()"></div><div class="b"><h3>Nông nghiệp số</h3><p>Truy xuất thông tin sản phẩm, minh bạch chuỗi giá trị.</p></div></article>
+      <article class="card"><div class="ph"><img src="assets/cong-nghiep.jpg" alt="Công nghiệp thông minh" onerror="this.remove()"></div><div class="b"><h3>Công nghiệp hiện đại</h3><p>Công nghiệp thông minh tại các cụm công nghiệp của xã.</p></div></article>
+      <article class="card"><div class="ph"><img src="assets/hon-ba.jpg" alt="Khu sinh thái Hòn Bà" onerror="this.remove()"></div><div class="b"><h3>Du lịch sinh thái</h3><p>Khai thác thế mạnh khu sinh thái Hòn Bà.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="prog">
+  <div class="in">
+    <h2 class="t">Chương trình Hội nghị</h2>
+    <p class="lead" style="color:#b9d3e2">Hội nghị diễn ra trong một buổi chiều, từ 15:00 đến 17:00.</p>
+    <ol class="tl">
+      <li><time>15:00 – 15:15</time>Đón tiếp đại biểu</li>
+      <li><time>15:15 – 15:30</time>Văn nghệ chào mừng</li>
+      <li><time>15:30 – 15:45</time>Tuyên bố lý do, giới thiệu đại biểu và khai mạc Hội nghị</li>
+      <li><time>15:45 – 16:00</time>Giới thiệu tổng quan, tiềm năng, lợi thế và cơ hội đầu tư của xã Suối Dầu</li>
+      <li><time>16:00 – 16:20</time>Công bố, giới thiệu Quy hoạch chung xã Suối Dầu đến năm 2050</li>
+      <li><time>16:20 – 16:40</time>Trao đổi của doanh nghiệp, nhà đầu tư</li>
+      <li><time>16:40 – 17:00</time>Phát biểu chỉ đạo và bế mạc Hội nghị</li>
+    </ol>
+  </div>
+</section>
+
+<section class="map">
+  <div class="in">
+    <h2 class="t">Địa điểm tổ chức</h2>
+    <p class="lead">Hội trường Nhà máy thuốc lá Khatoco Khánh Hòa, Cụm công nghiệp Trảng É 1, xã Suối Dầu.</p>
+    <iframe title="Bản đồ địa điểm Hội nghị" loading="lazy" allowfullscreen
+      src="https://maps.google.com/maps?q=12.181574,109.098797&z=16&output=embed"></iframe>
+  </div>
+</section>
+
+<footer>© 2026 Ủy ban nhân dân xã Suối Dầu, tỉnh Khánh Hòa</footer>
+
+<button class="music" id="music" type="button" aria-pressed="false">
+  <span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span id="mlabel">Bật nhạc nền</span>
+</button>
+<audio id="bgm" src="assets/music.mp3" loop preload="auto"></audio>
+
+<script>
+(function(){
+  var a=document.getElementById('bgm'),b=document.getElementById('music'),l=document.getElementById('mlabel');
+  a.volume=.55;
+  function set(on){b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);l.textContent=on?'Tắt nhạc nền':'Bật nhạc nền'}
+  function play(){a.play().then(function(){set(true)}).catch(function(){set(false)})}
+  b.addEventListener('click',function(e){e.stopPropagation();if(a.paused){play()}else{a.pause();set(false)}userSet=true});
+  // Trình duyệt chặn tự phát: thử phát ngay, nếu bị chặn thì phát ở lần chạm đầu tiên.
+  var userSet=false;
+  play();
+  function first(){if(!userSet&&a.paused)play();userSet=true;['pointerdown','keydown','touchstart'].forEach(function(t){document.removeEventListener(t,first)})}
+  ['pointerdown','keydown','touchstart'].forEach(function(t){document.addEventListener(t,first,{once:false})});
+})();
+</script>
+</body>
+</html>
